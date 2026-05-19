@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Horizon Cleaning - Clean Spaces. Brighter Tomorrows.</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons for beautiful standard modern UI icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            deep: '#0c2340',    /* Trustworthy Deep Navy */
+                            sky: '#05a6f0',     /* Crisp Sky Blue */
+                            lightSky: '#e6f4fe',/* Ultra-light blue for backgrounds */
+                            yellow: '#ffcc00',  /* Sunshine Yellow */
+                            darkYellow: '#e6b800'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        /* Subtle Animations */
+        .service-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .service-card:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- TOP ANNOUNCEMENT BANNER -->
+    <div class="bg-brand-deep text-white text-xs md:text-sm font-medium py-2 px-4 text-center sticky top-0 z-50 shadow-md">
+        <span class="inline-flex items-center gap-2">
+            <span class="bg-brand-yellow text-brand-deep text-[10px] font-bold px-2 py-0.5 rounded-full animate-pulse">SPECIAL OFFER</span>
+            Get <strong class="text-brand-yellow">10% OFF</strong> your very first booking with us today! 🎉
+        </span>
+    </div>
+
+    <!-- MAIN HEADER / NAVIGATION -->
+    <header class="bg-white/90 backdrop-blur-md border-b border-slate-100 sticky top-[36px] z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo & Name -->
+            <a href="#" class="flex items-center gap-3 group">
+                <!-- Custom Inline SVG representation of the Logo for high quality without external dependencies -->
+                <div class="w-12 h-12 relative flex-shrink-0 transition-transform group-hover:rotate-6 duration-300">
+                    <svg viewBox="0 0 100 100" class="w-full h-full">
+                        <circle cx="50" cy="50" r="48" fill="url(#blueGrad)" />
+                        <!-- Outter Broken Rings -->
+                        <circle cx="50" cy="50" r="44" fill="none" stroke="#0c2340" stroke-width="4" stroke-dasharray="180 50 40 20" />
+                        <circle cx="50" cy="50" r="44" fill="none" stroke="#ffcc00" stroke-width="4" stroke-dasharray="20 200" stroke-dashoffset="15" />
+                        <circle cx="50" cy="50" r="44" fill="none" stroke="#05a6f0" stroke-width="4" stroke-dasharray="30 200" stroke-dashoffset="140" />
+                        
+                        <!-- House Outline -->
+                        <path d="M28,52 L28,75 L45,75 L45,60 L55,60 L55,75 L72,75 L72,52 L50,32 Z" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" />
+                        <!-- Sun -->
+                        <circle cx="34" cy="38" r="8" fill="#ffcc00" />
+                        <path d="M34,26 L34,22 M34,50 L34,46 M22,38 L18,38 M46,38 L50,38 M25.5,29.5 L22,26 M42.5,46.5 L46,50 M25.5,46.5 L22,50 M42.5,29.5 L46,26" stroke="#ffcc00" stroke-width="2.5" stroke-linecap="round" />
+                        <!-- Sparkles -->
+                        <path d="M42,52 L44,55 L42,58 L40,55 Z" fill="#ffffff" />
+                        <path d="M47,44 L49,47 L47,50 L45,47 Z" fill="#ffffff" />
+                        <!-- Mop & Bucket Simplification -->
+                        <path d="M52,70 L68,40" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+                        <path d="M68,40 Q71,38 70,36 Q68,34 66,37" stroke="#ffffff" stroke-width="2" fill="none" />
+                        <!-- Bucket -->
+                        <path d="M60,62 L74,64 L70,78 L58,76 Z" fill="#ffffff" opacity="0.9" />
+                        <!-- Gradient Definitions -->
+                        <defs>
+                            <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#05a6f0" />
+                                <stop offset="100%" stop-color="#0c2340" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-brand-deep font-black tracking-tight text-lg md:text-xl leading-none">FRESH HORIZON</span>
+                    <span class="text-brand-sky font-bold tracking-widest text-xs">CLEANING</span>
+                </div>
+            </a>
+
+            <!-- Quick Desktop Contacts -->
+            <div class="hidden md:flex items-center gap-6">
+                <a href="mailto:dayasambo01@gmail.com" class="flex items-center gap-2 text-sm text-slate-600 hover:text-brand-sky transition-colors">
+                    <i data-lucide="mail" class="w-4 h-4 text-brand-sky"></i>
+                    dayasambo01@gmail.com
+                </a>
+                <a href="tel:0815654293" class="flex items-center gap-2 text-sm text-slate-600 hover:text-brand-sky transition-colors">
+                    <i data-lucide="phone" class="w-4 h-4 text-brand-sky"></i>
+                    081 565 4293
+                </a>
+                <a href="#quote-calculator" class="bg-brand-sky text-white px-5 py-2.5 rounded-full font-bold text-sm shadow-md shadow-brand-sky/20 hover:bg-brand-deep hover:shadow-lg transition-all">
+                    Book Now
+                </a>
+            </div>
+
+            <!-- Mobile Action Button -->
+            <a href="https://wa.me/27815654293" target="_blank" class="md:hidden bg-brand-yellow text-brand-deep p-2.5 rounded-full shadow-md" aria-label="WhatsApp Us">
+                <i data-lucide="message-square" class="w-5 h-5"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION WITH "HOWFUL" & EMOTIONAL SOLUTIONS COPY -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-brand-lightSky via-white to-white py-12 md:py-24">
+        <!-- Background accents -->
+        <div class="absolute top-1/2 left-0 w-72 h-72 bg-brand-sky/10 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute top-0 right-1/4 w-96 h-96 bg-brand-yellow/10 rounded-full blur-3xl -z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Copy -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-brand-sky/10 border border-brand-sky/20 text-brand-sky px-4 py-1.5 rounded-full text-xs md:text-sm font-semibold">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-brand-yellow fill-brand-yellow"></i>
+                        Your Sparkle is Our Passion
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-brand-deep leading-[1.15] tracking-tight">
+                        Hey, need some help with <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-sky to-blue-700">cleaning?</span>
+                    </h1>
+                    
+                    <p class="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto lg:mx-0 font-medium">
+                        We get it. Life gets busy, work piles up, and the very last thing you want to do with your free time is scrub floors or wrestle with laundry. 
+                    </p>
+
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-xl shadow-slate-100/80 max-w-2xl mx-auto lg:mx-0 space-y-4">
+                        <div class="flex items-start gap-3">
+                            <span class="bg-emerald-100 text-emerald-600 p-1.5 rounded-full mt-1">
+                                <i data-lucide="check" class="w-4 h-4"></i>
+                            </span>
+                            <p class="text-slate-700 text-left text-sm md:text-base">
+                                <strong>Here's the perfect solution:</strong> We step in with our detailed, reliable, and friendly cleaning team so you can instantly get your time—and peace of mind—back!
+                            </p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="bg-emerald-100 text-emerald-600 p-1.5 rounded-full mt-1">
+                                <i data-lucide="check" class="w-4 h-4"></i>
+                            </span>
+                            <p class="text-slate-700 text-left text-sm md:text-base">
+                                <strong>Zero stress pricing:</strong> No complicated quotes or guessing games. Just pick what you need below, see your instant estimate, and tap once to book on WhatsApp!
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Call To Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#quote-calculator" class="w-full sm:w-auto bg-brand-sky text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg shadow-brand-sky/30 hover:bg-brand-deep hover:shadow-xl transition-all flex items-center justify-center gap-2 group">
+                            Estimate & Book Instantly
+                            <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="https://wa.me/27815654293" target="_blank" class="w-full sm:w-auto bg-emerald-500 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg shadow-emerald-500/20 hover:bg-emerald-600 transition-all flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.488 1.45 5.416 1.451 5.564 0 10.093-4.52 10.097-10.077.002-2.693-1.045-5.225-2.951-7.133-1.905-1.907-4.432-2.956-7.125-2.957-5.564 0-10.091 4.521-10.095 10.081-.001 1.93.504 3.812 1.463 5.422l-.961 3.513 3.6-.944z"/>
+                            </svg>
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Visual Showcase -->
+                <div class="lg:col-span-5 relative">
+                    <!-- Custom Illustrated Clean Poster in Modern Web Layout -->
+                    <div class="bg-white rounded-3xl shadow-2xl shadow-slate-200 border border-slate-100 p-6 space-y-6 relative overflow-hidden">
+                        <!-- Yellow ribbon background detail -->
+                        <div class="absolute -top-12 -right-12 w-32 h-32 bg-brand-yellow/30 rounded-full blur-xl"></div>
+                        
+                        <div class="flex items-center gap-4 border-b border-slate-100 pb-4">
+                            <div class="w-12 h-12 rounded-full bg-brand-lightSky flex items-center justify-center text-brand-sky">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 text-base md:text-lg">Fresh Horizon Standard</h3>
+                                <p class="text-xs text-slate-500">Affordable. Reliable. Thorough.</p>
+                            </div>
+                        </div>
+
+                        <!-- Mini benefits list -->
+                        <div class="space-y-4">
+                            <div class="flex gap-3 items-center">
+                                <div class="bg-brand-lightSky p-2 rounded-xl text-brand-sky">
+                                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+                                </div>
+                                <span class="text-sm font-semibold text-slate-700">100% Sparkle Satisfaction Guarantee</span>
+                            </div>
+                            <div class="flex gap-3 items-center">
+                                <div class="bg-yellow-50 p-2 rounded-xl text-brand-yellow">
+                                    <i data-lucide="star" class="w-5 h-5 fill-brand-yellow"></i>
+                                </div>
+                                <span class="text-sm font-semibold text-slate-700">Highly Trained & Vetted Cleaners</span>
+                            </div>
+                            <div class="flex gap-3 items-center">
+                                <div class="bg-blue-50 p-2 rounded-xl text-brand-deep">
+                                    <i data-lucide="clock" class="w-5 h-5"></i>
+                                </div>
+                                <span class="text-sm font-semibold text-slate-700">On-Time & Fully Equipped Delivery</span>
+                            </div>
+                        </div>
+
+                        <!-- Brand Statement -->
+                        <div class="bg-brand-lightSky border border-brand-sky/20 rounded-2xl p-4 text-center">
+                            <p class="text-brand-deep font-bold text-sm">
+                                "Clean spaces lead to brighter tomorrows. Let us build yours."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Small absolute badges -->
+                    <div class="absolute -bottom-6 -left-6 bg-brand-yellow text-brand-deep px-5 py-3 rounded-2xl shadow-lg font-black text-center border-2 border-white transform -rotate-3 hover:rotate-0 transition-transform duration-300">
+                        <span class="block text-xs uppercase tracking-wider font-bold">First Booking</span>
+                        <span class="text-2xl">10% OFF</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE INTERACTIVE CALCULATOR SECTION -->
+    <section id="quote-calculator" class="py-16 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-sky font-bold text-sm uppercase tracking-widest">Interactive Calculator</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-brand-deep mt-2">
+                    Build Your Custom Cleaning Package
+                </h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    Click the packages and extra services you need below. Watch your price update live, enjoy an automatic 10% first-time discount, and book instantly on WhatsApp!
+                </p>
+            </div>
+
+            <!-- Main Estimator Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Services Selector Columns (Left & Middle) -->
+                <div class="lg:col-span-8 space-y-8">
+                    
+                    <!-- 1. MAIN SERVICES SELECTOR (Single Select) -->
+                    <div>
+                        <h3 class="text-lg font-bold text-brand-deep mb-4 flex items-center gap-2">
+                            <span class="bg-brand-deep text-white w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">1</span>
+                            Choose a Base Cleaning Service
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <!-- Standard Cleaning -->
+                            <div onclick="selectBaseService('standard', 600)" id="card-standard" class="service-card cursor-pointer bg-white p-5 rounded-2xl border-2 border-slate-200 hover:border-brand-sky relative flex flex-col justify-between h-full">
+                                <div class="absolute top-4 right-4 text-brand-sky hidden select-check">
+                                    <i data-lucide="check-circle" class="w-6 h-6 fill-brand-sky text-white"></i>
+                                </div>
+                                <div class="space-y-3">
+                                    <div class="w-10 h-10 rounded-xl bg-brand-lightSky text-brand-sky flex items-center justify-center">
+                                        <i data-lucide="home" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-lg text-slate-800">Standard Cleaning</h4>
+                                        <p class="text-xs text-brand-sky font-semibold uppercase tracking-wider mt-0.5">2 - 4 Bedrooms</p>
+                                    </div>
+                                    <p class="text-xs text-slate-500 leading-relaxed">
+                                        Perfect for regular upkeep, dusting, wiping surfaces, light vacuuming, and everyday household cleanliness.
+                                    </p>
+                                </div>
+                                <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                                    <span class="text-slate-400 text-xs">Fixed Rate</span>
+                                    <span class="text-2xl font-black text-brand-deep">R600</span>
+                                </div>
+                            </div>
+
+                            <!-- Deep Cleaning -->
+                            <div onclick="selectBaseService('deep', 900)" id="card-deep" class="service-card cursor-pointer bg-white p-5 rounded-2xl border-2 border-slate-200 hover:border-brand-sky relative flex flex-col justify-between h-full">
+                                <div class="absolute top-4 right-4 text-brand-sky hidden select-check">
+                                    <i data-lucide="check-circle" class="w-6 h-6 fill-brand-sky text-white"></i>
+                                </div>
+                                <div class="space-y-3">
+                                    <div class="w-10 h-10 rounded-xl bg-brand-lightSky text-brand-sky flex items-center justify-center">
+                                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-lg text-slate-800">Deep Cleaning</h4>
+                                        <p class="text-xs text-brand-sky font-semibold uppercase tracking-wider mt-0.5">Thorough & Detailed</p>
+                                    </div>
+                                    <p class="text-xs text-slate-500 leading-relaxed">
+                                        Intense scrubbing, lime scale removal, deep sanitation, and getting behind high-traffic appliances & areas.
+                                    </p>
+                                </div>
+                                <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                                    <span class="text-slate-400 text-xs">Starting From</span>
+                                    <span class="text-2xl font-black text-brand-deep">R900</span>
+                                </div>
+                            </div>
+
+                            <!-- Moving In / Moving Out -->
+                            <div onclick="selectBaseService('moving', 1200)" id="card-moving" class="service-card cursor-pointer bg-white p-5 rounded-2xl border-2 border-slate-200 hover:border-brand-sky relative flex flex-col justify-between h-full">
+                                <div class="absolute top-4 right-4 text-brand-sky hidden select-check">
+                                    <i data-lucide="check-circle" class="w-6 h-6 fill-brand-sky text-white"></i>
+                                </div>
+                                <div class="space-y-3">
+                                    <div class="w-10 h-10 rounded-xl bg-brand-lightSky text-brand-sky flex items-center justify-center">
+                                        <i data-lucide="truck" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-lg text-slate-800">Moving In / Out</h4>
+                                        <p class="text-xs text-brand-sky font-semibold uppercase tracking-wider mt-0.5">Fresh Start Clean</p>
+                                    </div>
+                                    <p class="text-xs text-slate-500 leading-relaxed">
+                                        Entire property deep clean including inside empty cupboards, oven interiors, and window interiors for stress-free moves.
+                                    </p>
+                                </div>
+                                <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                                    <span class="text-slate-400 text-xs">Comprehensive</span>
+                                    <span class="text-2xl font-black text-brand-deep">R1200</span>
+                                </div>
+                            </div>
+
+                            <!-- Event Cleaning -->
+                            <div onclick="selectBaseService('event', 1000)" id="card-event" class="service-card cursor-pointer bg-white p-5 rounded-2xl border-2 border-slate-200 hover:border-brand-sky relative flex flex-col justify-between h-full">
+                                <div class="absolute top-4 right-4 text-brand-sky hidden select-check">
+                                    <i data-lucide="check-circle" class="w-6 h-6 fill-brand-sky text-white"></i>
+                                </div>
+                                <div class="space-y-3">
+                                    <div class="w-10 h-10 rounded-xl bg-brand-lightSky text-brand-sky flex items-center justify-center">
+                                        <i data-lucide="party-popper" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-lg text-slate-800">Event Cleaning</h4>
+                                        <p class="text-xs text-brand-sky font-semibold uppercase tracking-wider mt-0.5">Special Occasions</p>
+                                    </div>
+                                    <p class="text-xs text-slate-500 leading-relaxed">
+                                        Pre-event preparation or post-party rescue cleanup. We'll handle trash, cups, spilled drinks, and restore the venue completely.
+                                    </p>
+                                </div>
+                                <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                                    <span class="text-slate-400 text-xs">Per Event</span>
+                                    <span class="text-2xl font-black text-brand-deep">R1000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- House Contract Mention -->
+                        <div class="bg-white p-4 rounded-xl border border-dashed border-slate-300 mt-4 flex flex-col md:flex-row items-center justify-between gap-3">
+                            <div class="flex items-center gap-3">
+                                <div class="text-brand-sky">
+                                    <i data-lucide="calendar" class="w-5 h-5"></i>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-600 font-medium">
+                                    Looking for structured <strong>Weekly or Monthly Contract House Cleaning</strong>?
+                                </p>
+                            </div>
+                            <button onclick="requestContractInfo()" class="bg-brand-deep hover:bg-brand-sky text-white text-xs font-bold px-4 py-2 rounded-lg transition-colors whitespace-nowrap">
+                                Get Contract Rates
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 2. ADD-ON SERVICES SELECTOR (Multiple Select) -->
+                    <div>
+                        <h3 class="text-lg font-bold text-brand-deep mb-4 flex items-center gap-2">
+                            <span class="bg-brand-deep text-white w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">2</span>
+                            Select Additional Services (Optional Add-ons)
+                        </h3>
+
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                            <!-- Windows -->
+                            <div onclick="toggleAddon('addon-windows', 'Windows Cleaning', 100)" id="addon-windows" class="service-card cursor-pointer bg-white p-4 rounded-xl border-2 border-slate-200 hover:border-brand-sky flex flex-col justify-between min-h-[140px]">
+                                <div class="flex items-start justify-between">
+                                    <div class="w-8 h-8 rounded-lg bg-blue-50 text-brand-sky flex items-center justify-center">
+                                        <i data-lucide="frame" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="addon-check hidden text-brand-sky">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 fill-brand-sky text-white"></i>
+                                    </span>
+                                </div>
+                                <div class="mt-3">
+                                    <h5 class="font-bold text-sm text-slate-800 leading-tight">Windows</h5>
+                                    <div class="flex items-center justify-between mt-1">
+                                        <span class="text-slate-400 text-[10px]">Add-on</span>
+                                        <span class="font-black text-brand-deep text-sm">R100</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Rugs -->
+                            <div onclick="toggleAddon('addon-rugs', 'Rug Deep Clean', 100)" id="addon-rugs" class="service-card cursor-pointer bg-white p-4 rounded-xl border-2 border-slate-200 hover:border-brand-sky flex flex-col justify-between min-h-[140px]">
+                                <div class="flex items-start justify-between">
+                                    <div class="w-8 h-8 rounded-lg bg-yellow-50 text-brand-yellow flex items-center justify-center">
+                                        <i data-lucide="layers" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="addon-check hidden text-brand-sky">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 fill-brand-sky text-white"></i>
+                                    </span>
+                                </div>
+                                <div class="mt-3">
+                                    <h5 class="font-bold text-sm text-slate-800 leading-tight">Rugs</h5>
+                                    <div class="flex items-center justify-between mt-1">
+                                        <span class="text-slate-400 text-[10px]">Add-on</span>
+                                        <span class="font-black text-brand-deep text-sm">R100</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Couches -->
+                            <div onclick="toggleAddon('addon-couches', 'Couch Sanitation', 250)" id="addon-couches" class="service-card cursor-pointer bg-white p-4 rounded-xl border-2 border-slate-200 hover:border-brand-sky flex flex-col justify-between min-h-[140px]">
+                                <div class="flex items-start justify-between">
+                                    <div class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-500 flex items-center justify-center">
+                                        <i data-lucide="sofa" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="addon-check hidden text-brand-sky">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 fill-brand-sky text-white"></i>
+                                    </span>
+                                </div>
+                                <div class="mt-3">
+                                    <h5 class="font-bold text-sm text-slate-800 leading-tight">Couches</h5>
+                                    <div class="flex items-center justify-between mt-1">
+                                        <span class="text-slate-400 text-[10px]">Add-on</span>
+                                        <span class="font-black text-brand-deep text-sm">R250</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Laundry -->
+                            <div onclick="toggleAddon('addon-laundry', 'Laundry Wash & Fold', 300)" id="addon-laundry" class="service-card cursor-pointer bg-white p-4 rounded-xl border-2 border-slate-200 hover:border-brand-sky flex flex-col justify-between min-h-[140px]">
+                                <div class="flex items-start justify-between">
+                                    <div class="w-8 h-8 rounded-lg bg-rose-50 text-rose-500 flex items-center justify-center">
+                                        <i data-lucide="washing-machine" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="addon-check hidden text-brand-sky">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 fill-brand-sky text-white"></i>
+                                    </span>
+                                </div>
+                                <div class="mt-3">
+                                    <h5 class="font-bold text-sm text-slate-800 leading-tight">Laundry</h5>
+                                    <div class="flex items-center justify-between mt-1">
+                                        <span class="text-slate-400 text-[10px]">Add-on</span>
+                                        <span class="font-black text-brand-deep text-sm">R300</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sneakers Kiddies -->
+                            <div onclick="toggleAddon('addon-kidssneakers', 'Sneakers (Kiddies)', 50)" id="addon-kidssneakers" class="service-card cursor-pointer bg-white p-4 rounded-xl border-2 border-slate-200 hover:border-brand-sky flex flex-col justify-between min-h-[140px]">
+                                <div class="flex items-start justify-between">
+                                    <div class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center">
+                                        <i data-lucide="footprints" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="addon-check hidden text-brand-sky">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 fill-brand-sky text-white"></i>
+                                    </span>
+                                </div>
+                                <div class="mt-3">
+                                    <h5 class="font-bold text-sm text-slate-800 leading-tight">Kiddies Sneakers</h5>
+                                    <div class="flex items-center justify-between mt-1">
+                                        <span class="text-slate-400 text-[10px]">Add-on</span>
+                                        <span class="font-black text-brand-deep text-sm">R50</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sneakers Adults -->
+                            <div onclick="toggleAddon('addon-adultsneakers', 'Sneakers (Adults)', 70)" id="addon-adultsneakers" class="service-card cursor-pointer bg-white p-4 rounded-xl border-2 border-slate-200 hover:border-brand-sky flex flex-col justify-between min-h-[140px]">
+                                <div class="flex items-start justify-between">
+                                    <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                                        <i data-lucide="footprints" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="addon-check hidden text-brand-sky">
+                                        <i data-lucide="check-circle-2" class="w-5 h-5 fill-brand-sky text-white"></i>
+                                    </span>
+                                </div>
+                                <div class="mt-3">
+                                    <h5 class="font-bold text-sm text-slate-800 leading-tight">Adult Sneakers</h5>
+                                    <div class="flex items-center justify-between mt-1">
+                                        <span class="text-slate-400 text-[10px]">Add-on</span>
+                                        <span class="font-black text-brand-deep text-sm">R70</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sticky Summary / Checkout Sidebar (Right) -->
+                <div class="lg:col-span-4 sticky top-28">
+                    <div class="bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden">
+                        
+                        <!-- Header -->
+                        <div class="bg-brand-deep p-6 text-white">
+                            <h4 class="font-extrabold text-lg">Booking Summary</h4>
+                            <p class="text-xs text-brand-lightSky opacity-80 mt-1">Your real-time pricing estimate</p>
+                        </div>
+
+                        <!-- Details Block -->
+                        <div class="p-6 space-y-4">
+                            <!-- Selected Base Service -->
+                            <div class="flex justify-between items-start text-sm border-b border-slate-100 pb-3">
+                                <div>
+                                    <span class="text-xs text-slate-400 font-bold uppercase tracking-wider">Base Plan</span>
+                                    <p id="selected-base-name" class="font-bold text-slate-700 mt-0.5">Please choose one...</p>
+                                </div>
+                                <span id="selected-base-price" class="font-extrabold text-slate-800">R0</span>
+                            </div>
+
+                            <!-- Selected Addons list -->
+                            <div class="space-y-2 border-b border-slate-100 pb-3">
+                                <span class="text-xs text-slate-400 font-bold uppercase tracking-wider block">Add-ons Selected</span>
+                                <div id="addons-summary-list" class="space-y-1">
+                                    <p class="text-xs text-slate-400 italic">No add-ons selected yet.</p>
+                                </div>
+                            </div>
+
+                            <!-- Subtotal -->
+                            <div class="flex justify-between text-sm pt-1">
+                                <span class="text-slate-500">Subtotal</span>
+                                <strong id="summary-subtotal" class="text-slate-700 font-semibold">R0</strong>
+                            </div>
+
+                            <!-- Discount (10% first booking) -->
+                            <div class="flex justify-between text-sm text-emerald-600 font-semibold">
+                                <span class="flex items-center gap-1">
+                                    First Booking (10% Off)
+                                </span>
+                                <span id="summary-discount">-R0</span>
+                            </div>
+
+                            <!-- Grand Total -->
+                            <div class="bg-brand-lightSky p-4 rounded-2xl flex items-center justify-between border border-brand-sky/20">
+                                <div>
+                                    <span class="text-xs text-brand-deep font-bold uppercase tracking-wider">Estimated Total</span>
+                                    <p class="text-[10px] text-slate-500">Subject to size & condition</p>
+                                </div>
+                                <span id="summary-grandtotal" class="text-3xl font-black text-brand-deep">R0</span>
+                            </div>
+
+                            <!-- Notice info box -->
+                            <div class="flex gap-2 bg-yellow-50 p-3 rounded-xl border border-yellow-200/50">
+                                <i data-lucide="info" class="w-4 h-4 text-brand-yellow shrink-0 mt-0.5"></i>
+                                <p class="text-[10px] text-slate-600 leading-relaxed">
+                                    Prices may vary depending on the absolute property size, overall condition, or any specific customer requirements.
+                                </p>
+                            </div>
+
+                            <!-- Action WhatsApp Booking Button -->
+                            <button onclick="sendWhatsAppBooking()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold py-4 px-6 rounded-full shadow-lg shadow-emerald-500/20 transition-all flex items-center justify-center gap-2 group text-base">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.488 1.45 5.416 1.451 5.564 0 10.093-4.52 10.097-10.077.002-2.693-1.045-5.225-2.951-7.133-1.905-1.907-4.432-2.956-7.125-2.957-5.564 0-10.091 4.521-10.095 10.081-.001 1.93.504 3.812 1.463 5.422l-.961 3.513 3.6-.944z"/>
+                                </svg>
+                                Book on WhatsApp Now
+                            </button>
+
+                            <p class="text-center text-[11px] text-slate-400">
+                                Tapping will open WhatsApp with your chosen services automatically written down!
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BIO / ABOUT SECTION WITH "HOWFUL" COPY -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Left Column: Rich Warm Copy -->
+                <div class="space-y-6">
+                    <span class="text-brand-sky font-bold text-sm uppercase tracking-widest">Our Heart & Mission</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-deep tracking-tight">
+                        We don't just sweep dust — we bring back your comfort.
+                    </h2>
+                    
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                        At <strong>Fresh Horizon Cleaning</strong>, we believe that walking into a beautifully spotless, tidy home isn't a luxury; it's a foundational part of living a happy, peaceful life. 
+                    </p>
+
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                        Whether you are a busy parent juggling multiple schedules, an entrepreneur grinding out late hours, or simply someone who would rather spend their weekend focusing on what actually matters, we exist to give you your space back.
+                    </p>
+
+                    <!-- Core highlights block -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="flex items-start gap-2.5">
+                            <div class="text-brand-yellow mt-0.5">
+                                <i data-lucide="sparkle" class="w-5 h-5 fill-brand-yellow"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-sm">Locally Loved</h4>
+                                <p class="text-xs text-slate-500">Based in Gauteng, South Africa.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <div class="text-brand-yellow mt-0.5">
+                                <i data-lucide="sparkle" class="w-5 h-5 fill-brand-yellow"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-sm">Eco-Conscious</h4>
+                                <p class="text-xs text-slate-500">Using safe, effective products.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct Email Action Box -->
+                    <div class="bg-brand-lightSky border border-brand-sky/20 rounded-2xl p-5 mt-4">
+                        <h4 class="font-bold text-brand-deep text-sm mb-1">Direct inquiries or custom proposal needed?</h4>
+                        <p class="text-slate-600 text-xs mb-3">Shoot our management an email directly and we'll reply within the hour!</p>
+                        <a href="mailto:dayasambo01@gmail.com" class="inline-flex items-center gap-2 text-brand-sky font-extrabold text-sm hover:underline">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                            dayasambo01@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Visual Trust Blocks -->
+                <div class="space-y-4">
+                    <!-- High Fidelity Trust Banner -->
+                    <div class="bg-gradient-to-r from-brand-deep to-blue-900 rounded-3xl p-8 text-white relative overflow-hidden shadow-xl">
+                        <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-white/5 rounded-full"></div>
+                        
+                        <span class="text-brand-yellow font-bold text-xs uppercase tracking-widest">Our Promise</span>
+                        <h3 class="text-2xl font-bold mt-2">Perfect Clean Guarantee</h3>
+                        <p class="text-brand-lightSky text-xs mt-2 opacity-90 leading-relaxed">
+                            If any spot we agreed to clean is not perfectly sparkling, we will immediately return to fix it at zero extra charge to you. No arguments, just clean satisfaction!
+                        </p>
+                    </div>
+
+                    <!-- Contact Card Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="bg-slate-50 border border-slate-100 p-5 rounded-2xl flex items-center gap-3">
+                            <span class="bg-emerald-100 text-emerald-600 p-3 rounded-xl">
+                                <i data-lucide="phone-call" class="w-6 h-6"></i>
+                            </span>
+                            <div>
+                                <span class="text-[10px] text-slate-400 font-bold block">TALK TO US</span>
+                                <a href="tel:0815654293" class="font-extrabold text-sm text-brand-deep hover:text-brand-sky transition-colors">081 565 4293</a>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-50 border border-slate-100 p-5 rounded-2xl flex items-center gap-3">
+                            <span class="bg-blue-100 text-blue-600 p-3 rounded-xl">
+                                <i data-lucide="linkedin" class="w-6 h-6"></i>
+                            </span>
+                            <div>
+                                <span class="text-[10px] text-slate-400 font-bold block">FOLLOW US</span>
+                                <a href="https://linkedin.com" target="_blank" class="font-extrabold text-sm text-brand-deep hover:text-brand-sky transition-colors">LinkedIn Profile</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION FOR EASIER SELLING -->
+    <section class="py-16 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-black text-brand-deep text-center mb-8">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4">
+                <details class="group bg-white rounded-2xl p-5 border border-slate-200" open>
+                    <summary class="flex justify-between items-center font-bold text-slate-800 cursor-pointer list-none">
+                        <span>How do I pay? Do you need a deposit?</span>
+                        <span class="transition group-open:rotate-180">
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-500"></i>
+                        </span>
+                    </summary>
+                    <p class="text-slate-600 text-xs sm:text-sm mt-3 leading-relaxed">
+                        We accept convenient electronic bank transfers (EFT) or cash payments on completion. For first-time clients booking custom plans or larger properties, we may require a standard reservation deposit to secure your slot.
+                    </p>
+                </details>
+
+                <details class="group bg-white rounded-2xl p-5 border border-slate-200">
+                    <summary class="flex justify-between items-center font-bold text-slate-800 cursor-pointer list-none">
+                        <span>Do you bring your own cleaning detergents and equipment?</span>
+                        <span class="transition group-open:rotate-180">
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-500"></i>
+                        </span>
+                    </summary>
+                    <p class="text-slate-600 text-xs sm:text-sm mt-3 leading-relaxed">
+                        Yes, absolutely! Our team arrives fully prepared with standard professional-grade cleaning chemicals, mop systems, heavy-duty vacuums, and clean microfiber cloths. If you have specialty surfaces or prefer your own signature scented cleaners used, simply let us know!
+                    </p>
+                </details>
+
+                <details class="group bg-white rounded-2xl p-5 border border-slate-200">
+                    <summary class="flex justify-between items-center font-bold text-slate-800 cursor-pointer list-none">
+                        <span>Can I schedule weekly or bi-weekly recurring cleaning?</span>
+                        <span class="transition group-open:rotate-180">
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-500"></i>
+                        </span>
+                    </summary>
+                    <p class="text-slate-600 text-xs sm:text-sm mt-3 leading-relaxed">
+                        Yes! We specialize in hassle-free contracts. After clicking "Get Contract Rates" above or mentioning it on WhatsApp, we can tailor a custom plan for you with additional flat rate loyalty discounts.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN FOOTER -->
+    <footer class="bg-brand-deep text-white pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-700">
+                
+                <!-- Left: Branding & Tagline -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 relative flex-shrink-0">
+                            <svg viewBox="0 0 100 100" class="w-full h-full">
+                                <circle cx="50" cy="50" r="48" fill="#ffffff" />
+                                <circle cx="50" cy="50" r="44" fill="none" stroke="#05a6f0" stroke-width="4" />
+                                <path d="M28,52 L28,75 L45,75 L45,60 L55,60 L55,75 L72,75 L72,52 L50,32 Z" fill="none" stroke="#0c2340" stroke-width="3" />
+                                <circle cx="34" cy="38" r="8" fill="#ffcc00" />
+                            </svg>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-white font-extrabold tracking-tight text-lg">FRESH HORIZON</span>
+                            <span class="text-brand-sky font-bold tracking-widest text-xs">CLEANING</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 max-w-xs leading-relaxed">
+                        Reliable, deep cleaning solutions matching high standards. We serve you so you can focus on making beautiful memories in clean spaces.
+                    </p>
+                </div>
+
+                <!-- Middle: Contact Details list -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-sm tracking-wider uppercase text-slate-300">Quick Contacts</h4>
+                    <ul class="space-y-2 text-xs text-slate-400">
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="phone" class="w-4 h-4 text-brand-sky"></i>
+                            <a href="tel:0815654293" class="hover:text-white transition-colors">081 565 4293</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="mail" class="w-4 h-4 text-brand-sky"></i>
+                            <a href="mailto:dayasambo01@gmail.com" class="hover:text-white transition-colors">dayasambo01@gmail.com</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-brand-sky"></i>
+                            <span>Gauteng, South Africa</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right: Navigation Links -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-sm tracking-wider uppercase text-slate-300">Useful Links</h4>
+                    <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs text-slate-400">
+                        <a href="#quote-calculator" class="hover:text-white transition-colors">Pricing Estimator</a>
+                        <a href="https://linkedin.com" target="_blank" class="hover:text-white transition-colors">LinkedIn Profile</a>
+                        <a href="https://wa.me/27815654293" target="_blank" class="hover:text-white transition-colors">WhatsApp Direct</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright & Compliance -->
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 Fresh Horizon Cleaning. All Rights Reserved.</p>
+                <p>Designed with passion &middot; Sparkle Guaranteed.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE CALCULATOR ENGINE SCRIPT -->
+    <script>
+        // Store user selections
+        let selectedBase = { id: '', name: '', price: 0 };
+        let selectedAddons = {};
+
+        // Run lucide icons replacement
+        lucide.createIcons();
+
+        // Base service selector function
+        function selectBaseService(serviceId, price) {
+            // Mapping UI strings
+            const serviceNames = {
+                'standard': 'Standard Cleaning (2-4 Bed)',
+                'deep': 'Deep Cleaning Package',
+                'moving': 'Moving In / Moving Out Deep Clean',
+                'event': 'Special Event Event Clean'
+            };
+
+            // Reset visual selections
+            ['standard', 'deep', 'moving', 'event'].forEach(id => {
+                const card = document.getElementById(`card-${id}`);
+                card.classList.remove('border-brand-sky', 'bg-brand-lightSky/40');
+                card.classList.add('border-slate-200', 'bg-white');
+                card.querySelector('.select-check').classList.add('hidden');
+            });
+
+            // Set current base
+            selectedBase.id = serviceId;
+            selectedBase.name = serviceNames[serviceId];
+            selectedBase.price = price;
+
+            // Update Selected UI Card
+            const activeCard = document.getElementById(`card-${serviceId}`);
+            activeCard.classList.add('border-brand-sky', 'bg-brand-lightSky/40');
+            activeCard.classList.remove('border-slate-200', 'bg-white');
+            activeCard.querySelector('.select-check').classList.remove('hidden');
+
+            // Calculate new totals
+            calculateInvoice();
+        }
+
+        // Addon toggle function
+        function toggleAddon(addonId, name, price) {
+            const card = document.getElementById(addonId);
+            const check = card.querySelector('.addon-check');
+
+            if (selectedAddons[addonId]) {
+                // Remove addon
+                delete selectedAddons[addonId];
+                card.classList.remove('border-brand-sky', 'bg-brand-lightSky/40');
+                card.classList.add('border-slate-200', 'bg-white');
+                check.classList.add('hidden');
+            } else {
+                // Add addon
+                selectedAddons[addonId] = { name, price };
+                card.classList.add('border-brand-sky', 'bg-brand-lightSky/40');
+                card.classList.remove('border-slate-200', 'bg-white');
+                check.classList.remove('hidden');
+            }
+
+            // Calculate new totals
+            calculateInvoice();
+        }
+
+        // Live math calculations
+        function calculateInvoice() {
+            // Base service UI updates
+            const baseNameUI = document.getElementById('selected-base-name');
+            const basePriceUI = document.getElementById('selected-base-price');
+            
+            if (selectedBase.id) {
+                baseNameUI.textContent = selectedBase.name;
+                baseNameUI.classList.remove('text-slate-400', 'italic');
+                baseNameUI.classList.add('text-slate-700', 'font-bold');
+                basePriceUI.textContent = `R${selectedBase.price}`;
+            } else {
+                baseNameUI.textContent = "Please choose one...";
+                baseNameUI.classList.add('text-slate-400', 'italic');
+                basePriceUI.textContent = "R0";
+            }
+
+            // Addon list UI updates
+            const listUI = document.getElementById('addons-summary-list');
+            listUI.innerHTML = ''; // Reset list
+
+            let addonsTotal = 0;
+            const addonKeys = Object.keys(selectedAddons);
+
+            if (addonKeys.length > 0) {
+                addonKeys.forEach(key => {
+                    const item = selectedAddons[key];
+                    addonsTotal += item.price;
+
+                    const row = document.createElement('div');
+                    row.className = 'flex justify-between items-center text-xs text-slate-600 font-medium py-0.5';
+                    row.innerHTML = `
+                        <span>+ ${item.name}</span>
+                        <span class="font-semibold text-slate-800">R${item.price}</span>
+                    `;
+                    listUI.appendChild(row);
+                });
+            } else {
+                listUI.innerHTML = `<p class="text-xs text-slate-400 italic">No add-ons selected yet.</p>`;
+            }
+
+            // Math computations
+            const subtotal = selectedBase.price + addonsTotal;
+            const discount = Math.round(subtotal * 0.10); // 10% Off
+            const grandTotal = subtotal - discount;
+
+            // Set variables to UI
+            document.getElementById('summary-subtotal').textContent = `R${subtotal}`;
+            document.getElementById('summary-discount').textContent = `-R${discount}`;
+            document.getElementById('summary-grandtotal').textContent = `R${grandTotal}`;
+        }
+
+        // Generate and dispatch WhatsApp Message API
+        function sendWhatsAppBooking() {
+            if (!selectedBase.id) {
+                alertCustomMessage("Wait! Please pick a main clean package (Step 1) so we can prepare your quote.");
+                return;
+            }
+
+            // Constructing beautiful Whatsapp output format
+            let message = `*Hello Fresh Horizon Cleaning!* ✨\n`;
+            message += `I saw your interactive website and want to book a clean! Here is my quote breakdown:\n\n`;
+            message += `*1. Base Service:*\n`;
+            message += `• ${selectedBase.name} - R${selectedBase.price}\n\n`;
+
+            const keys = Object.keys(selectedAddons);
+            if (keys.length > 0) {
+                message += `*2. Add-on Services:*\n`;
+                keys.forEach(key => {
+                    message += `• ${selectedAddons[key].name} - R${selectedAddons[key].price}\n`;
+                });
+                message += `\n`;
+            }
+
+            // Final totals
+            const subtotal = selectedBase.price + keys.reduce((acc, curr) => acc + selectedAddons[curr].price, 0);
+            const discount = Math.round(subtotal * 0.1);
+            const grandTotal = subtotal - discount;
+
+            message += `----------------------------\n`;
+            message += `*Subtotal:* R${subtotal}\n`;
+            message += `*First Booking Discount (10%):* -R${discount}\n`;
+            message += `*Estimated Total:* R${grandTotal}\n`;
+            message += `----------------------------\n\n`;
+            message += `Please confirm your next available date and time slot! 📆`;
+
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/27815654293?text=${encodedMessage}`;
+            
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // Fast actions info triggers
+        function requestContractInfo() {
+            const message = `*Hello Fresh Horizon Cleaning!*\nI am interested in setting up a regular Weekly or Monthly cleaning contract for my household. Please send over your special flat rates!`;
+            window.open(`https://wa.me/27815654293?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // Modal replacement for standard browser alerts to meet best practice requirements
+        function alertCustomMessage(text) {
+            const alertBox = document.createElement('div');
+            alertBox.className = "fixed inset-0 flex items-center justify-center bg-black/50 z-[100] p-4";
+            alertBox.innerHTML = `
+                <div class="bg-white rounded-3xl p-6 max-w-sm w-full shadow-2xl space-y-4 text-center">
+                    <div class="w-12 h-12 rounded-full bg-brand-lightSky text-brand-sky flex items-center justify-center mx-auto">
+                        <i data-lucide="help-circle" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-800 text-lg">Incomplete Choice</h4>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">${text}</p>
+                    <button onclick="this.parentElement.parentElement.remove()" class="bg-brand-sky text-white w-full py-2.5 rounded-full font-bold text-sm shadow-md hover:bg-brand-deep transition-all">
+                        Got it, select now
+                    </button>
+                </div>
+            `;
+            document.body.appendChild(alertBox);
+            lucide.createIcons();
+        }
+
+        // Choose standard clean by default on startup
+        window.onload = function() {
+            selectBaseService('standard', 600);
+        }
+    </script>
+</body>
+</html>
